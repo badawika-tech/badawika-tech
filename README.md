@@ -3,13 +3,14 @@
 <img src="assets/header.svg" width="100%" alt="Ahmed Elbadawi, Multimedia and IT student at AASTMT" />
 
 <p>
-  <a href="https://www.badawi.software/"><img src="https://img.shields.io/badge/badawi.software-6D28D9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
-  <a href="https://github.com/badawika-tech"><img src="https://img.shields.io/badge/%40badawika--tech-0EA5E9?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.badawi.software/"><img src="https://img.shields.io/badge/badawi.software-6D28D9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>&nbsp;&nbsp;<a href="https://github.com/badawika-tech"><img src="https://img.shields.io/badge/%40badawika--tech-0EA5E9?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
 **I design the interface and build the code behind it.** Most of what I ship starts as a design problem before it becomes a build.
 
 </div>
+
+## Selected work
 
 <table>
   <tr>
@@ -105,5 +106,4 @@
 
 ## Elsewhere
 
-<a href="https://www.badawi.software/"><img src="https://img.shields.io/badge/Website-badawi.software-6D28D9?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" /></a>
-<a href="https://github.com/badawika-tech"><img src="https://img.shields.io/badge/GitHub-badawika--tech-0EA5E9?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://www.badawi.software/"><img src="https://img.shields.io/badge/Website-badawi.software-6D28D9?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" /></a>&nbsp;&nbsp;<a href="https://github.com/badawika-tech"><img src="https://img.shields.io/badge/GitHub-badawika--tech-0EA5E9?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
