@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="280" viewBox="0 0 1280 280" role="img" aria-label="Ahmed Elbadawi">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4C1D95"/>
+      <stop offset="55%" stop-color="#5B21B6"/>
+      <stop offset="100%" stop-color="#0369A1"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#A78BFA"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="280" fill="url(#bg)"/>
+  <rect width="1280" height="280" fill="url(#grid)"/>
+
+  <g fill="none" stroke="#FFFFFF" stroke-opacity="0.13" stroke-width="2">
+    <path d="M980 60h80l34 34v60h56"/>
+    <path d="M980 170h60"/>
+    <path d="M1160 60v54h44"/>
+    <circle cx="980" cy="60" r="4" fill="#FFFFFF" fill-opacity="0.32" stroke="none"/>
+    <circle cx="980" cy="170" r="4" fill="#FFFFFF" fill-opacity="0.32" stroke="none"/>
+    <circle cx="1094" cy="154" r="4" fill="#FFFFFF" fill-opacity="0.32" stroke="none"/>
+    <circle cx="1204" cy="114" r="4" fill="#FFFFFF" fill-opacity="0.32" stroke="none"/>
+  </g>
+  <g fill="none" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="2">
+    <path d="M72 258h96l26-26h96"/>
+    <circle cx="72" cy="258" r="4" fill="#FFFFFF" fill-opacity="0.3" stroke="none"/>
+    <circle cx="290" cy="232" r="4" fill="#FFFFFF" fill-opacity="0.3" stroke="none"/>
+  </g>
+
+  <text x="72" y="112" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="58" font-weight="700" fill="#FFFFFF" letter-spacing="-1">Ahmed Elbadawi</text>
+  <rect x="72" y="134" width="96" height="6" rx="3" fill="url(#accent)"/>
+  <text x="72" y="182" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" fill="#E9D5FF" fill-opacity="0.95">Multimedia &amp; IT student at AASTMT</text>
+  <text x="72" y="216" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="19" fill="#BAE6FD" fill-opacity="0.9">Flutter · Next.js · Kotlin · Python</text>
+</svg>
