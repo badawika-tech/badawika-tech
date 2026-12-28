@@ -91,18 +91,9 @@
 
 ## GitHub at a glance
 
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=badawika-tech&show_icons=true&hide_rank=true&include_all_commits=true&theme=tokyonight&hide_border=true&title_color=0EA5E9&icon_color=6D28D9&text_color=c9d1d9&bg_color=0D1117" />
-  <img src="https://github-readme-stats.vercel.app/api?username=badawika-tech&show_icons=true&hide_rank=true&include_all_commits=true&theme=default&hide_border=true&title_color=6D28D9&icon_color=0EA5E9&text_color=24292f&bg_color=ffffff" width="47%" alt="GitHub stats" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=badawika-tech&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&title_color=0EA5E9&text_color=c9d1d9&bg_color=0D1117" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=badawika-tech&layout=compact&langs_count=8&theme=default&hide_border=true&title_color=6D28D9&text_color=24292f&bg_color=ffffff" width="40%" alt="Top languages" />
-</picture>
-
-</div>
+<p align="center">
+  <a href="https://github.com/badawika-tech?tab=repositories"><img src="https://img.shields.io/badge/Repositories-6D28D9?style=for-the-badge&logo=github&logoColor=white" alt="Public repositories" /></a>&nbsp;&nbsp;<a href="https://github.com/badawika-tech"><img src="https://img.shields.io/badge/Contribution%20graph-0EA5E9?style=for-the-badge&logo=github&logoColor=white" alt="Contribution graph" /></a>
+</p>
 
 ## Elsewhere
 
